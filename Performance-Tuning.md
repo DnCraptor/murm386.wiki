@@ -31,6 +31,8 @@ JITMEM DEFAULT
 
 Use the game's actual executable. This is a valid command sequence, not a universal optimum. The PM32 cap is part of the total arena, not extra PSRAM. The next allocation can be smaller than the configured amount due to available contiguous memory. See [JIT cache and memory control](JIT-Cache).
 
+For ordinary workloads keep `EMM=OFF`; the optional EMS card is intended for EMS-dependent software such as TIM2. It adds memory-access overhead and reserves 2 MiB when at least 4 MiB PSRAM is detected. Compare otherwise identical builds before quantifying its cost on a current release. See [EMS / LTEMM setup](DOS-Compatibility#expanded-memory-ems--ltemm).
+
 ## Separate performance from diagnostics
 
 For comparable production-speed runs keep logging, PC sampling and workload tracing off. Build a separate diagnostic image when investigating a regression. Keep its exact ELF and map: SRAM placement and timing can differ from the control build. Use `XLAT_LOG` for translator records; `AUDIO_TRACE` requires it, and cannot be combined with PC_SAMPLE. Stream tracing is intentionally slow and must not be used as a performance baseline.

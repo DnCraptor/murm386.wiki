@@ -20,7 +20,7 @@ Defaults below are declarations in root `CMakeLists.txt` at main / firmware 1.38
 | `FORCE_HDMI` | OFF | Force digital output; C2 normally sets ON |
 | `FORCE_VGA` | OFF | Force analog output; takes precedence |
 | `M2P2_HSTX_AUDIO` | ON for M2 | M2, pico2, 504 MHz, RP2350 Arm; C0 SLAVE uses its own driver |
-| `EMM` | OFF | LTEMM support |
+| `EMM` | OFF | Emulated LTEMS card, `-emm` suffix; 2 MiB reserved when at least 4 MiB PSRAM is detected; requires [DOS-side LTEMM setup](DOS-Compatibility#expanded-memory-ems--ltemm) |
 | `MIDI_GM_DLS` | OFF | Optional wavetable bank; declared in NO_PAGING branch |
 | `AUTOTYPE` | empty | Keys to type after boot |
 

@@ -19,7 +19,24 @@ Native ARM ELF/EZ programs are not ordinary x86 DOS executables. See [Native app
 
 The native environment provides host-side memory management. Its CONFIG.SYS loader recognizes conventional memory-manager filenames including HIMEM.SYS, HIMEMX.EXE, XMGR.SYS/EXE, QRAM.SYS, QEMM.SYS, 386MAX.SYS, QEMM386.SYS, BLUEMAX.SYS and NETROOM.SYS. Instead of running these drivers, it installs a guest-visible device-chain placeholder for the host XMS manager. The existence of the placeholder is not evidence that every option of the original driver is implemented.
 
-EMS is a separate build configuration (`EMM=ON`, `-emm` filename suffix). The project README documents LTEMM with `DEVICEHIGH=C:\LTEMM.EXE /P:D000` for that variant. Do not assume the standard build provides the same EMS setup. In a separately booted guest DOS, driver behavior belongs to that guest environment.
+### Expanded memory (EMS / LTEMM)
+
+The `EMM=ON` CMake option adds emulation of an LTEMS expanded-memory card (`-emm` in the firmware filename). It is OFF by default. The firmware provides a 64 KiB page frame at guest physical `D0000h–DFFFFh` (four 16 KiB windows); it does not replace the DOS-side EMS driver. With at least 4 MiB of detected PSRAM, the current guest-memory setup reserves 2 MiB for EMS, reducing the remaining guest RAM budget by that amount. Do not assume the same EMS capacity on hardware without that backing memory.
+
+For EMS-dependent DOS software, such as The Incredible Machine 2 (TIM2), use the `-emm` firmware and load LTEMM as recommended in the [project README](https://github.com/DnCraptor/murm386#emm-for--emmuf2-only):
+
+1. Obtain `LTEMM.EXE` separately and place it at `C:\LTEMM.EXE` (or adjust the path below).
+2. Add the following line to the active `FDCONFIG.SYS` or `CONFIG.SYS` on the DOS startup drive. Native FreeDOS prefers `FDCONFIG.SYS` when it exists.
+
+```dos
+DEVICEHIGH=C:\LTEMM.EXE /P:D000
+```
+
+3. Reboot, confirm that LTEMM initializes successfully and that the DOS memory report shows EMS, then launch the game. A POST indication of 2048 KiB EMS alone does not confirm that the driver has installed its DOS EMS services.
+
+Keep the D000 page frame free of conflicting upper-memory allocations or other EMS managers. Use the ordinary non-EMM firmware for software that does not need EMS: emulating the card adds overhead and reserves memory. Historical community reports estimated a 10–15% performance cost in older builds; this is not a measured v1.38 result. An `-emm` build is not a substitute for XMS or a general compatibility/performance upgrade. Guest DOS startup files and memory managers must be configured independently.
+
+See [Game compatibility](Game-Compatibility) for the TIM2 launch report; implementation: [CMakeLists.txt](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt), [guest RAM setup](https://github.com/DnCraptor/murm386/blob/main/src/main.c), [EMS card emulation](https://github.com/DnCraptor/murm386/blob/main/src/pc.c).
 
 The RP2350's physical SRAM/PSRAM capacity is not the same as free conventional DOS memory or available XMS. Native allocations, guest memory and JIT resources have different lifetimes. Record the actual reported DOS memory when investigating a failing application.
 

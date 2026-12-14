@@ -10,8 +10,13 @@ This is a record of observed tests, not a promise of complete compatibility. Tes
 | Wolf3D | Run and exited; loading-music dropout reported absent | Same historical run; causality not established |
 | Doom | Run and exited | Same historical run; no complete-playthrough claim |
 | DOS Navigator | Reported to start, print a few lines and hang | User report, 6 Dec 2026; exact firmware not recorded; retest needed |
+| The Incredible Machine 2 (TIM2) | Successful launch reported; EMS-dependent title | Maintainer confirmation, 14 Dec 2026; exact passing UF2 and full gameplay not recorded |
 
 The first three observations are recorded in the [JIT architecture notes](https://github.com/DnCraptor/murm386/blob/main/docs/FDOS-JIT-architecture.md) (search for `085610`). They are not new tests of 1.38. The DOS Navigator observation is a project UAT report; no specific cause or current status has been established here.
+
+## EMS-dependent games
+
+The Incredible Machine 2 (TIM2) was the reason for the experimental 2 MiB EMS-card build on 15 November. The [original report](https://t.me/ZX_MURMULATOR/285125/302780) did not yet establish a successful launch; the maintainer subsequently confirmed that the game launched on 14 December. Use an `EMM=ON` / `-emm` firmware with the LTEMM driver configured as `DEVICEHIGH=C:\LTEMM.EXE /P:D000`. See [EMS / LTEMM setup](DOS-Compatibility#expanded-memory-ems--ltemm). The exact passing firmware, driver version and an equivalent EMM-off control test were not supplied; this is a launch report, not a complete gameplay certification or a measured comparison of the two variants.
 
 ## Community follow-up
 

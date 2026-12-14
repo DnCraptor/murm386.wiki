@@ -6,6 +6,8 @@ These answers address questions raised in the [Murm386 community topic](https://
 
 **What does `-np` mean?** No guest-RAM paging. It requires working QSPI PSRAM, not just a Pico with a large flash chip or the Murmulator's separate SPI PSRAM. Choose a paging build when the direct-memory requirement cannot be met. A paging build can use a swap file; `SWAP` is not evidence that QSPI PSRAM was detected. See [Supported hardware](Supported-Hardware) and [Getting started](Getting-Started).
 
+**When do I need an `-emm` build?** For software that needs expanded memory (EMS), notably The Incredible Machine 2 (TIM2). Enable EMM in CMake or select the `-emm` UF2, and load `DEVICEHIGH=C:\LTEMM.EXE /P:D000` in the active DOS startup configuration. The emulated card alone is not the DOS EMS driver. Prefer the ordinary firmware for software that does not require EMS, because EMM adds overhead and reserves memory. See [EMS / LTEMM setup](DOS-Compatibility#expanded-memory-ems--ltemm).
+
 **Is it ARM or x86?** Both, at different layers. The microcontroller executes ARM firmware, including the integrated BIOS, FreeDOS and FCOM. Ordinary DOS x86 binaries remain guest code (XRIP interpreter and eligible JIT regions). Native ARM ELF/EZ applications are a separate execution path. Native BIOS/DOS particularly benefit programs that frequently call disk or console services; CPU-intensive guest workloads depend on the emulator and translator. There is no universal equivalent PC clock. See [CPU and JIT](CPU-and-JIT).
 
 **Why does the guest adapter not change in my VGA256-np build?** Direct-memory builds use the VGA256 profile. Runtime adapter selection is intended for paging builds. Do not confuse the guest adapter with VGA versus digital physical output.
