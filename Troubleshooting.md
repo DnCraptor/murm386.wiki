@@ -52,3 +52,5 @@ A diagnostic build is not the same binary as a production performance build. Pre
 Report problems in [GitHub Issues](https://github.com/DnCraptor/murm386/issues), with the configuration and reproducible steps described in [Game compatibility](Game-Compatibility). See [diagnostic implementation](https://github.com/DnCraptor/murm386/blob/main/src/diag.c) and [CMake options](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
 
 See [Diagnostics reference](Diagnostics-Reference) for exact boot messages, native fault fields and EXT error namespaces.
+
+For systematic regression testing and a copyable issue template, see [UAT guide](UAT-Guide).

@@ -31,7 +31,7 @@ The first run used M2P2, VGA256/HSTX, 504 MHz, 1.6 V, P66 and NO_PAGING. The lat
 
 1. Record the exact firmware name, commit, board, memory size, physical output, runtime settings and actual clocks. Keep `mips_limit=-` for maximum-throughput tests.
 2. Hold the workload and DOS configuration fixed. For a JIT comparison change only the intended option (for example `XLAT` or `XLAT_PM32`); do not inadvertently change `XLAT_TRACES` as well.
-3. Keep cold and warm persistent JIT caches separate. Preserve original program files and document how the cache was prepared.
+3. Keep cold runs and warm resident JIT runs separate. Preserve original program files and record the reset/warm-up procedure. Persistent SD caching is not an established feature in this source revision.
 4. For production speed measurements use `XLAT_LOG=OFF` and `PC_SAMPLE=OFF`; diagnostic builds may change timing and SRAM placement.
 5. Repeat measurements and report the range or median as well as any peak. Keep screenshots and original logs.
 6. Validate real workloads and output correctness. A faster score with a compatibility regression is not automatically a successful optimization.
@@ -39,3 +39,5 @@ The first run used M2P2, VGA256/HSTX, 504 MHz, 1.6 V, P66 and NO_PAGING. The lat
 `PIN_CLOCKS=ON` is available for controlled clock-scaling experiments where saved settings would otherwise override build clocks. This is a build option, not a general requirement.
 
 For diagnostics see [Troubleshooting](Troubleshooting), [CPU and JIT](CPU-and-JIT) and the [build configuration](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
+
+See [Performance tuning](Performance-Tuning) and [UAT guide](UAT-Guide) for a practical test protocol.

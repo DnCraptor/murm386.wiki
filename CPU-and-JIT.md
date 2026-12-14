@@ -35,3 +35,5 @@ The architecture documents include historical experiments and proposed work. The
 ## Runtime memory control
 
 See [JIT cache and memory control](JIT-Cache) for the JITMEM utility, cache lifecycle and the status of persistent SD caching. The [Memory architecture](Memory-Architecture) page explains SRAM regions and guest/native memory ownership.
+
+See [Performance tuning](Performance-Tuning) for controlled comparisons, and [CMake reference](CMake-Reference) for build-time limits and dependencies.

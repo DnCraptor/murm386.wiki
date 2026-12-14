@@ -34,3 +34,5 @@ With EXT HOST, the remote video adapter owns guest graphics state and communicat
 Record both the guest configuration (e.g. selected sound device or video mode) and physical output path. Reproduce with the same program and media, compare one variable at a time, and collect matching firmware diagnostics. A symptom in the physical output is not sufficient evidence of a fault in the guest device, or vice versa.
 
 Related: [Audio](Audio), [Video modes](Video-Modes), [Input devices](Input-Devices), [USB and storage](USB-and-Storage), [Troubleshooting](Troubleshooting).
+
+See [Guest PC hardware reference](PC-Hardware-Reference) for the guest-visible port, IRQ and DMA assignments.

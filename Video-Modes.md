@@ -37,3 +37,5 @@ For a monitor that loses sync, try the matching physical connector and boot over
 Implementation: [video_profile.c](https://github.com/DnCraptor/murm386/blob/main/src/video_profile.c), [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [VGA driver](https://github.com/DnCraptor/murm386/tree/main/drivers/vga), [HSTX driver](https://github.com/DnCraptor/murm386/tree/main/drivers/hdmi-hstx).
 
 See [Board pinouts](Board-Pinouts) for GPIO blocks and board-specific routing differences.
+
+For exact native BIOS availability by adapter and output (including VBE limitations), see [Video mode matrix](Video-Mode-Matrix).

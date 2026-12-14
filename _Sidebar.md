@@ -14,7 +14,9 @@
 - [Disk Manager](Disk-Manager)
 - [USB and storage](USB-and-Storage)
 - [Video modes](Video-Modes)
+- [Video mode matrix](Video-Mode-Matrix)
 - [Audio](Audio)
+- [Guest PC hardware reference](PC-Hardware-Reference)
 - [Input devices](Input-Devices)
 - [Configuration reference](Configuration-Reference)
 
@@ -27,7 +29,9 @@
 - [Frank DEV Commander](Frank-DEV-Commander)
 - [Game and application compatibility](Game-Compatibility)
 - [Benchmarks](Benchmarks)
+- [Performance tuning](Performance-Tuning)
 - [Troubleshooting](Troubleshooting)
+- [UAT guide](UAT-Guide)
 - [Diagnostics reference](Diagnostics-Reference)
 - [Glossary](Glossary)
 
@@ -42,6 +46,7 @@
 - [Memory architecture](Memory-Architecture)
 - [PC device architecture](PC-Device-Architecture)
 - [Building from source](Building-from-Source)
+- [CMake reference](CMake-Reference)
 - [Coprocessor](Coprocessor)
 
 **Project links**

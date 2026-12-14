@@ -40,3 +40,5 @@ Evidence: screenshot, recording, log (if available)
 Use PASS only for the explicitly described scenario. Check keyboard and mouse, graphics, music and digital audio, loading/saving and clean exit independently. For an intermittent problem record its frequency and whether a cold start changes it. Avoid posting copyrighted game binaries or complete proprietary disk images.
 
 See [DOS compatibility](DOS-Compatibility), [Benchmarks](Benchmarks) and [Troubleshooting](Troubleshooting).
+
+See [UAT guide](UAT-Guide) for regression coverage and [Guest PC hardware reference](PC-Hardware-Reference) for guest sound setup values.

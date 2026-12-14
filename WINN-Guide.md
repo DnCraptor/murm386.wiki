@@ -73,3 +73,5 @@ cmake --build build-np
 ```
 
 Related: [Native DOS API](Native-DOS-API), [Building from source](Building-from-Source).
+
+Consult the [Video mode matrix](Video-Mode-Matrix) before selecting a display driver, especially for HSTX analog output or EXT HOST.

@@ -40,3 +40,5 @@ The `MIDI_GM_DLS` CMake option enables the General MIDI wavetable bank path in t
 Implementation: [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [board_config.h](https://github.com/DnCraptor/murm386/blob/main/src/board_config.h), [audio driver](https://github.com/DnCraptor/murm386/tree/main/drivers/audio), [CMakeLists.txt](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
 
 See [Board pinouts](Board-Pinouts) for I2S, PWM and hardware AY assignments.
+
+For DOS game setup values (ports, IRQ and DMA) and mutually exclusive devices, see [Guest PC hardware reference](PC-Hardware-Reference).

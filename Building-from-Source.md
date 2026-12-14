@@ -30,3 +30,5 @@ Use `./build.sh --help` for the wrapper options. Direct CMake configuration expo
 CMake writes firmware outputs under `bin/<CMAKE_BUILD_TYPE>/`. Firmware filenames encode the board, video profile, clock, PSRAM setting, version and relevant feature suffixes such as `-np`.
 
 Use the [current CMakeLists.txt](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt) and [build.sh](https://github.com/DnCraptor/murm386/blob/main/build.sh) as the reference. Overclocked builds are not guaranteed to work on every board.
+
+See [CMake reference](CMake-Reference) for defaults, dependencies, role constraints and reproducible configuration examples.

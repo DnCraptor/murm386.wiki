@@ -15,7 +15,9 @@ The current source uses the XRIP 386 core. Older documentation describing select
 - [Disk Manager](Disk-Manager)
 - [USB and storage](USB-and-Storage)
 - [Video modes](Video-Modes)
+- [Video mode matrix](Video-Mode-Matrix)
 - [Audio](Audio)
+- [Guest PC hardware reference](PC-Hardware-Reference)
 - [Input devices](Input-Devices)
 - [Configuration reference](Configuration-Reference)
 - [DOS compatibility](DOS-Compatibility)
@@ -25,7 +27,9 @@ The current source uses the XRIP 386 core. Older documentation describing select
 - [Frank DEV Commander](Frank-DEV-Commander)
 - [Game and application compatibility](Game-Compatibility)
 - [Benchmarks](Benchmarks)
+- [Performance tuning](Performance-Tuning)
 - [Troubleshooting](Troubleshooting)
+- [UAT guide](UAT-Guide)
 - [Diagnostics reference](Diagnostics-Reference)
 - [Glossary](Glossary)
 - [Native applications (ELF/EZ)](Native-Applications)
@@ -37,6 +41,7 @@ The current source uses the XRIP 386 core. Older documentation describing select
 - [Memory architecture](Memory-Architecture)
 - [PC device architecture](PC-Device-Architecture)
 - [Building from source](Building-from-Source)
+- [CMake reference](CMake-Reference)
 - [Coprocessor](Coprocessor)
 
 This documentation starts from the main branch at firmware version 1.38. Build options are not a guarantee that every hardware combination or DOS application has been qualified.
