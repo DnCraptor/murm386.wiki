@@ -62,3 +62,5 @@ For driver flags, optimizer controls, build dependencies and component licensing
 ## ELF2EZ command
 
 The converter accepts `elf2ez [/y] [--thumb2] [--xip] [-o output] <input-file>`. For example, `ELF2EZ -o DEMO.EXE DEMO.ELF` selects an explicit output filename. `/y` permits overwriting; `--xip` requires compatible input built with the appropriate XIP runtime. Conversion does not resolve missing firmware imports or turn an arbitrary hosted ARM executable into an FDOS application. See [Native applications](Native-Applications) and [converter source](https://github.com/DnCraptor/murm386/blob/main/apps/elf2ez/elf2ez.c).
+
+For the integrated file manager and editor workflow, see [Frank DEV Commander](Frank-DEV-Commander).

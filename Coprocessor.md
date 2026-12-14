@@ -36,3 +36,5 @@ The autonomous SLAVE demo (without EXT_LINK_TEST) exercises local scanout and VR
 - [Transport wiring, discovery and qualification](https://github.com/DnCraptor/murm386/blob/main/coprocessor/EXT2_TEST.md)
 
 These engineering notes contain historical stages as well as implementation details; use the matching revision and board for an actual wiring procedure. C0 remains an experimental bring-up profile, not a claim of universal WeAct board compatibility.
+
+The bench connector wiring is tabulated in [External peripherals](External-Peripherals); see [Diagnostics reference](Diagnostics-Reference) for HOST RPC errors.

@@ -7,6 +7,8 @@ The current source uses the XRIP 386 core. Older documentation describing select
 ## Documentation
 
 - [Supported hardware](Supported-Hardware)
+- [Board pinouts](Board-Pinouts)
+- [External peripherals](External-Peripherals)
 - [Getting started](Getting-Started)
 - [Keyboard shortcuts and setup](Keyboard-Shortcuts)
 - [Hardware settings / Safe Setup](BIOS-Setup)
@@ -19,9 +21,13 @@ The current source uses the XRIP 386 core. Older documentation describing select
 - [DOS compatibility](DOS-Compatibility)
 - [FCOM command reference](FCOM-Reference)
 - [Application catalog](Application-Catalog)
+- [WINN guide](WINN-Guide)
+- [Frank DEV Commander](Frank-DEV-Commander)
 - [Game and application compatibility](Game-Compatibility)
 - [Benchmarks](Benchmarks)
 - [Troubleshooting](Troubleshooting)
+- [Diagnostics reference](Diagnostics-Reference)
+- [Glossary](Glossary)
 - [Native applications (ELF/EZ)](Native-Applications)
 - [Native DOS API](Native-DOS-API)
 - [FRANK ABI](FRANK-ABI)

@@ -3,6 +3,8 @@
 - [Home](Home)
 - [Overview](Overview)
 - [Supported hardware](Supported-Hardware)
+- [Board pinouts](Board-Pinouts)
+- [External peripherals](External-Peripherals)
 - [Getting started](Getting-Started)
 - [Keyboard shortcuts and setup](Keyboard-Shortcuts)
 
@@ -21,9 +23,13 @@
 - [DOS compatibility](DOS-Compatibility)
 - [FCOM command reference](FCOM-Reference)
 - [Application catalog](Application-Catalog)
+- [WINN guide](WINN-Guide)
+- [Frank DEV Commander](Frank-DEV-Commander)
 - [Game and application compatibility](Game-Compatibility)
 - [Benchmarks](Benchmarks)
 - [Troubleshooting](Troubleshooting)
+- [Diagnostics reference](Diagnostics-Reference)
+- [Glossary](Glossary)
 
 **Development and internals**
 

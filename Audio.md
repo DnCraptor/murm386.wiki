@@ -38,3 +38,5 @@ The marker names in `.config/386/<board variant>/` are `force_pwm`, `force_i2s`,
 The `MIDI_GM_DLS` CMake option enables the General MIDI wavetable bank path in the no-paging configuration. MPU-401 is the guest MIDI interface. The wavetable bank occupies PSRAM, so it competes with other memory users. This page does not prescribe a particular bank or claim MIDI compatibility for every title.
 
 Implementation: [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [board_config.h](https://github.com/DnCraptor/murm386/blob/main/src/board_config.h), [audio driver](https://github.com/DnCraptor/murm386/tree/main/drivers/audio), [CMakeLists.txt](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
+
+See [Board pinouts](Board-Pinouts) for I2S, PWM and hardware AY assignments.

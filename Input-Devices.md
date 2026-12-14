@@ -19,3 +19,5 @@ NES Mouse uses the gamepad as a mouse. Enabling it disables the normal PS/2/USB 
 Save the settings and restart when requested. The keyboard shortcuts remain firmware controls, distinct from the guest application's own input bindings.
 
 Implementation: [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [main.c](https://github.com/DnCraptor/murm386/blob/main/src/main.c), [board_config.h](https://github.com/DnCraptor/murm386/blob/main/src/board_config.h).
+
+See [Board pinouts](Board-Pinouts) for firmware GPIO assignments and [External peripherals](External-Peripherals) for connection considerations.

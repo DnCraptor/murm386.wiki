@@ -55,3 +55,5 @@ See [FDC upstream-adaptation README](https://github.com/DnCraptor/murm386/blob/m
 Run `WIN` from the installation directory. Retain a backup of the INI files when updating. The active display driver and shell are configured in `SYSTEM.INI`. Do not mix arbitrary external Windows DLLs with the staged native libraries or assume every Win16 program works.
 
 For configuration, individual components, compatibility limitations and build instructions see the [WINN README](https://github.com/DnCraptor/murm386/blob/main/apps/win/README.md).
+
+See also the [WINN guide](WINN-Guide) and [Frank DEV Commander guide](Frank-DEV-Commander).

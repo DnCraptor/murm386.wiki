@@ -20,3 +20,5 @@ The board configuration selects the QMI PSRAM chip-select pin according to the c
 Physical output and the guest-visible video adapter are separate settings. The M2 HSTX build requires the RP2350 Arm platform and a 504 MHz build clock. Other video paths use PIO. Audio backend availability depends on the physical board.
 
 The authoritative wiring reference is [src/board_config.h](https://github.com/DnCraptor/murm386/blob/main/src/board_config.h). Build-time constraints are in [CMakeLists.txt](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
+
+See [Board pinouts](Board-Pinouts) for GPIO assignments and [External peripherals](External-Peripherals) for connection guidance.

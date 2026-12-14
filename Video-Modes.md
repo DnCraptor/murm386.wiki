@@ -35,3 +35,5 @@ The Stretch 350-line modes option controls stretching of the corresponding guest
 For a monitor that loses sync, try the matching physical connector and boot override. Use Delete at startup to enter [Safe Setup](BIOS-Setup) and undo unsuitable saved settings. Do not infer an unsupported guest mode merely from the monitor's physical resolution.
 
 Implementation: [video_profile.c](https://github.com/DnCraptor/murm386/blob/main/src/video_profile.c), [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [VGA driver](https://github.com/DnCraptor/murm386/tree/main/drivers/vga), [HSTX driver](https://github.com/DnCraptor/murm386/tree/main/drivers/hdmi-hstx).
+
+See [Board pinouts](Board-Pinouts) for GPIO blocks and board-specific routing differences.

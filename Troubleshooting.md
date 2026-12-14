@@ -50,3 +50,5 @@ Esc in the DEVICE-mode Disk Manager requests a return to HOST and reboot. Discon
 A diagnostic build is not the same binary as a production performance build. Preserve the exact ELF/MAP files for address resolution and the corresponding UF2, log and firmware commit. For fault reports photograph the complete dump, including register and fault status fields; do not report only the PC value. The diagnostic IRQ can observe some stuck native loops but cannot guarantee capture of every lockup.
 
 Report problems in [GitHub Issues](https://github.com/DnCraptor/murm386/issues), with the configuration and reproducible steps described in [Game compatibility](Game-Compatibility). See [diagnostic implementation](https://github.com/DnCraptor/murm386/blob/main/src/diag.c) and [CMake options](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt).
+
+See [Diagnostics reference](Diagnostics-Reference) for exact boot messages, native fault fields and EXT error namespaces.
