@@ -5,6 +5,21 @@
 - [Supported hardware](Supported-Hardware)
 - [Getting started](Getting-Started)
 - [Keyboard shortcuts and setup](Keyboard-Shortcuts)
+
+**Using Murm386**
+
+- [Hardware settings / Safe Setup](BIOS-Setup)
+- [Disk Manager](Disk-Manager)
+- [USB and storage](USB-and-Storage)
+- [Video modes](Video-Modes)
+- [Audio](Audio)
+- [Input devices](Input-Devices)
+
+**Development and internals**
+
+- [Native applications (ELF/EZ)](Native-Applications)
+- [FRANK ABI](FRANK-ABI)
+- [Development tools](Development-Tools)
 - [CPU, JIT and memory](CPU-and-JIT)
 - [Building from source](Building-from-Source)
 - [Coprocessor](Coprocessor)
