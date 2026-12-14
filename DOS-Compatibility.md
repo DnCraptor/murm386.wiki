@@ -11,7 +11,7 @@ Select `BOOT OS` in [Disk Manager](Disk-Manager) and save/reboot. The default fi
 
 ## Native FreeDOS and FCOM
 
-The kernel is a port of FreeDOS in `src/fdos`; FCOM is the firmware command interpreter. The native DOS environment processes `CONFIG.SYS` and `AUTOEXEC.BAT`. Standard startup configuration, DOS drive letters, PATH and application execution are separate from the firmware INI. F5 skips startup processing and F8 enables tracing when prompted by the native DOS startup code.
+The kernel is a port of FreeDOS in `src/fdos`; FCOM is the firmware command interpreter. The native DOS environment looks for `FDCONFIG.SYS` before `CONFIG.SYS`; the default permanent FCOM shell tries `FDAUTO.BAT` before `AUTOEXEC.BAT` on its current drive, unless configured otherwise. A boot floppy can supply these files even when its own DOS kernel is not executed. Prefer startup files intended for FreeDOS. For the integrated BIOS mouse driver, start without CTMOUSE; for raw SD exposure use SD-CARD in Disk Manager rather than a legacy MAPDRIVE line. Standard startup configuration, DOS drive letters, PATH and application execution are separate from the firmware INI. F5 skips startup processing and F8 enables tracing when prompted by the native DOS startup code.
 
 Native ARM ELF/EZ programs are not ordinary x86 DOS executables. See [Native applications](Native-Applications) for their loader constraints and [Development tools](Development-Tools) for compiling them.
 

@@ -21,3 +21,9 @@ Save the settings and restart when requested. The keyboard shortcuts remain firm
 Implementation: [settingsui.c](https://github.com/DnCraptor/murm386/blob/main/src/settingsui.c), [main.c](https://github.com/DnCraptor/murm386/blob/main/src/main.c), [board_config.h](https://github.com/DnCraptor/murm386/blob/main/src/board_config.h).
 
 See [Board pinouts](Board-Pinouts) for firmware GPIO assignments and [External peripherals](External-Peripherals) for connection considerations.
+
+## Practical USB mouse setup
+
+A USB mouse was reported working on M1. Use HOST mode and an appropriate host adapter. Where the board cannot source peripheral VBUS, use a compatible externally powered OTG hub; the exact power wiring depends on the hardware revision. Do not short a diode or connect power rails without board-specific electrical documentation.
+
+With native BIOS and mouse enabled, INT 33h is already implemented; loading CTMOUSE can replace the INT 33h/IRQ12 vectors. For a missing mouse, distinguish USB detection, guest driver availability and application support. With joysticks, calibrate axes and buttons inside the game as well as checking the emulated gameport. See [bios_33h.c](https://github.com/DnCraptor/murm386/blob/main/src/bios/bios_33h.c) and [Community test reports](Community-Test-Reports).

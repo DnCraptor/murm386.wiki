@@ -13,9 +13,15 @@ This is a record of observed tests, not a promise of complete compatibility. Tes
 
 The first three observations are recorded in the [JIT architecture notes](https://github.com/DnCraptor/murm386/blob/main/docs/FDOS-JIT-architecture.md) (search for `085610`). They are not new tests of 1.38. The DOS Navigator observation is a project UAT report; no specific cause or current status has been established here.
 
+## Community follow-up
+
+Lode Runner (`LODE.COM`) hung shortly after startup on v1.31-np-jit32-3. A fix was announced on 5 December in the HSTX `-4` build, with XT (0.330 MIPS) recommended to avoid excessive game speed. A later `-6` Z2 build also addressed the missing status line. Retest the current firmware, including the status line, rather than marking the title fully passed from the fix announcement alone.
+
+The adapted X-COM alpha announced on 11 December is not the original DOS executable. Test original guest and adapted versions separately. See [Community test reports](Community-Test-Reports) for dated references and [Running native Doom](Native-Doom) for the ARM Doom port.
+
 ## Retest queue
 
-The following are useful coverage targets, not published pass/fail claims: X-COM: UFO Defense, Duke Nukem 3D, FastDoom, Wolf8086, Lode Runner, Dungeon Keeper, King's Bounty and DOS Navigator. Test the exact original executable separately from native ARM ports, patches and enhanced editions.
+The following are useful coverage targets, not published pass/fail claims: X-COM: UFO Defense, Duke Nukem 3D, FastDoom, Wolf8086, Dungeon Keeper, King's Bounty and DOS Navigator. Test the exact original executable separately from native ARM ports, patches and enhanced editions.
 
 ## How to report a result
 

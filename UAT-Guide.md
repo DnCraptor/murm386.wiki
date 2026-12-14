@@ -63,3 +63,5 @@ Evidence: screenshot / video / log / matching ELF-MAP-DIS
 Attach the smallest legal reproducer and relevant logs. Do not upload proprietary disk images, copyrighted game executables, credentials or unrelated personal files. When reporting a native crash, preserve the exact firmware ELF for address resolution. For EXT faults record the full RPC/reason/wire line, not just one number.
 
 Submit a [GitHub issue](https://github.com/DnCraptor/murm386/issues) or the project's established UAT channel. See [Diagnostics reference](Diagnostics-Reference), [Troubleshooting](Troubleshooting), [Game compatibility](Game-Compatibility), [Benchmarks](Benchmarks).
+
+The [community test reports](Community-Test-Reports) provide dated reproduction cases for a focused regression pass, including DVI, USB recovery, raw SD ordering, Lode Runner and ROM diagnostics.

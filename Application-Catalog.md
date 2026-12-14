@@ -57,3 +57,5 @@ Run `WIN` from the installation directory. Retain a backup of the INI files when
 For configuration, individual components, compatibility limitations and build instructions see the [WINN README](https://github.com/DnCraptor/murm386/blob/main/apps/win/README.md).
 
 See also the [WINN guide](WINN-Guide) and [Frank DEV Commander guide](Frank-DEV-Commander).
+
+See [Running native Doom](Native-Doom) for the required IWAD files, working directory and startup troubleshooting.

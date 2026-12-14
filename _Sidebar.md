@@ -6,6 +6,7 @@
 - [Board pinouts](Board-Pinouts)
 - [External peripherals](External-Peripherals)
 - [Getting started](Getting-Started)
+- [Frequently asked questions](FAQ)
 - [Keyboard shortcuts and setup](Keyboard-Shortcuts)
 
 **Using Murm386**
@@ -28,6 +29,8 @@
 - [WINN guide](WINN-Guide)
 - [Frank DEV Commander](Frank-DEV-Commander)
 - [Game and application compatibility](Game-Compatibility)
+- [Community test reports](Community-Test-Reports)
+- [Running native Doom](Native-Doom)
 - [Benchmarks](Benchmarks)
 - [Performance tuning](Performance-Tuning)
 - [Troubleshooting](Troubleshooting)

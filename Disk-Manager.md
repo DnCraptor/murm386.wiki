@@ -43,8 +43,14 @@ This is independent of the BIOS row. Save and reboot after changing the boot OS.
 
 The SD-CARD option exposes the raw card through the BIOS disk interface, with its position set to First or Last. This is distinct from mounting an ordinary image file. Back up the card before allowing guest software to modify raw storage.
 
-USB DEVICE mode exports the first attached image, checked in this order: FDD-0, FDD-1, ATA0-0, ATA0-1, ATA1-0, ATA1-1. It opens the Disk Manager at startup. See [USB and storage](USB-and-Storage) for the role-switching procedure.
+USB DEVICE mode exports the first attached image, checked in this order: FDD-0, FDD-1, ATA0-0, ATA0-1, ATA1-0, ATA1-1. With no attached image, DEVICE falls back to raw SD and enables SD-CARD if necessary. It opens the Disk Manager at startup. See [USB and storage](USB-and-Storage) for the role-switching procedure.
 
 The modem firmware row accepts `.bin` files. It is a separate flashing operation, not a guest drive; select Flash and Exit only with the correct modem firmware.
 
 Implementation: [diskui.c](https://github.com/DnCraptor/murm386/blob/main/src/diskui.c), [diskui.h](https://github.com/DnCraptor/murm386/blob/main/src/diskui.h).
+
+## Why a DOS drive letter is missing
+
+First/Last control BIOS ordering, not a fixed drive letter. The current BIOS lists raw SD in addition to attached ATA HDDs and appends a detected USB mass-storage disk after them. DOS assigns letters to recognized partitions at boot; an optical ATA slot is not an ordinary HDD. In a v1.27-2 report, four attached HDD images plus SD left one drive inaccessible; using three images was the suggested workaround. This report is not proof of a current four-disk BIOS limit. Reproduce with First and Last and record the boot partition listing before filing an issue. See [Community test reports](Community-Test-Reports) and [disk.c](https://github.com/DnCraptor/murm386/blob/main/src/disk.c#L625-L705).
+
+Do not hot-remove the physical SD card. Refreshing a file manager does not invalidate firmware or DOS filesystem state. Use the controlled USB export workflow or power off first.

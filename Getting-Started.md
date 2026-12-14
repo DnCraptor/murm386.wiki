@@ -27,3 +27,5 @@ The board-specific directory is determined by `BOARD_VARIANT_STR`, not necessari
 ## Recovery
 
 Hold Delete at power-on to enter Safe Setup. The recovery path opens settings without applying saved hardware parameters and reboots after exiting. It is separate from normal guest execution.
+
+For common questions about build selection, first boot, disk letters and USB peripherals, see [FAQ](FAQ). The `SWAP` startup indication does not mean QSPI PSRAM is present. Old `/286` setup instructions and unrelated `/murmulator` configuration files should not be used as current Murm386 configuration paths.

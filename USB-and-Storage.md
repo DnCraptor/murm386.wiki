@@ -14,7 +14,7 @@ HOST is used for supported USB peripherals, including HID keyboard/mouse and USB
 4. Connect the native USB port to the computer. DEVICE mode opens the Disk Manager and exports the selected image as USB mass storage.
 5. Complete file operations and safely eject the USB storage from the computer before returning to HOST. Esc in the DEVICE Disk Manager saves HOST, shuts down USB and reboots. Disconnect handling also returns the firmware to HOST; the menu documents an automatic exit after 30 seconds without a USB host.
 
-The exported object is an attached disk image, not necessarily the entire physical SD card. Do not use an image simultaneously from two filesystems. Before USB export, shut down software that writes to it and keep a backup of important data.
+If no floppy or ATA image is attached, DEVICE falls back to the entire physical SD card. The Disk Manager enables raw SD (Last) if it was Off, before binding the USB medium. To copy new images onto the card rather than into an image, detach all floppy/ATA images, save the configuration, then enter DEVICE. Confirm the highlighted medium before writing; this fallback exposes the card itself, including its filesystem. See [USB mass-storage implementation](https://github.com/DnCraptor/murm386/blob/main/drivers/usbhid/usbmsc_device.c). Do not use an image simultaneously from two filesystems. Before USB export, shut down software that writes to it and keep a backup of important data.
 
 A USB keyboard attached to the native USB port cannot remain a HOST peripheral while that port is operating as DEVICE. Use PS/2 where supported or allow the automatic return path to complete.
 

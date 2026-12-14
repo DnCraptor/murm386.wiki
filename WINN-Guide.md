@@ -75,3 +75,5 @@ cmake --build build-np
 Related: [Native DOS API](Native-DOS-API), [Building from source](Building-from-Source).
 
 Consult the [Video mode matrix](Video-Mode-Matrix) before selecting a display driver, especially for HSTX analog output or EXT HOST.
+
+Do not remove the physical SD card to add applications while WINN is running. Close WINN and use the controlled [USB and storage](USB-and-Storage) procedure, or power off before removing the card. Refreshing a panel does not remount DOS storage. See [Community test reports](Community-Test-Reports).

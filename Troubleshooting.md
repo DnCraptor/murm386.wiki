@@ -54,3 +54,11 @@ Report problems in [GitHub Issues](https://github.com/DnCraptor/murm386/issues),
 See [Diagnostics reference](Diagnostics-Reference) for exact boot messages, native fault fields and EXT error namespaces.
 
 For systematic regression testing and a copyable issue template, see [UAT guide](UAT-Guide).
+
+## Practical support cases
+
+- A USB keyboard that stops responding immediately after Win+F10 is expected in DEVICE mode. A keyboard that stops responding during ordinary HOST operation is a different problem. Record whether the firmware OSD opens, and whether reconnecting the keyboard restores input.
+- For a blank DVI monitor, test HDMI audio disabled and compare a matching PIO/DVI build where available. Repeat Delete during the USB startup input window if a held key was missed. Do not assume an HDMI TV or capture device proves DVI compatibility.
+- An SD directory that appears stale after removing and reinserting the card is not a file-manager refresh bug by itself. Power off before removing the card; use controlled USB export for file transfer.
+
+More examples and original reports: [FAQ](FAQ), [Community test reports](Community-Test-Reports).
