@@ -14,6 +14,14 @@
 - [Video modes](Video-Modes)
 - [Audio](Audio)
 - [Input devices](Input-Devices)
+- [Configuration reference](Configuration-Reference)
+
+**Compatibility and diagnostics**
+
+- [DOS compatibility](DOS-Compatibility)
+- [Game and application compatibility](Game-Compatibility)
+- [Benchmarks](Benchmarks)
+- [Troubleshooting](Troubleshooting)
 
 **Development and internals**
 
