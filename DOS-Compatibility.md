@@ -30,3 +30,5 @@ XRIP provides x86 execution; eligible flat, unpaged 32-bit protected-mode code m
 For a failure, record the exact extender/version, boot path, last visible message, FPU setting, memory information, JIT options and a reproducible command line. Compare interpreter-only and JIT builds of the same revision before attributing a failure to the translator.
 
 See [Game compatibility](Game-Compatibility), [Troubleshooting](Troubleshooting), [CONFIG.SYS implementation](https://github.com/DnCraptor/murm386/blob/main/src/fdos/config.cpp), [FCOM source](https://github.com/DnCraptor/murm386/tree/main/src/fdos/fcom), and [PM32 design notes](https://github.com/DnCraptor/murm386/blob/main/docs/FDOS-PM32-architecture.md).
+
+See [FCOM command reference](FCOM-Reference) for internal shell commands and [Application catalog](Application-Catalog) for staged tools.

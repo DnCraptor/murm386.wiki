@@ -58,3 +58,7 @@ CC1 has a 126-byte DOS command-tail limit. Keep the TEMP path short. The driver 
 Automatic EZ conversion is not included. Use the separate `elf2ez` utility for that format. The Frank API and compiler-helper coverage is still evolving; see [FRANK ABI](FRANK-ABI) and [Native applications](Native-Applications).
 
 For driver flags, optimizer controls, build dependencies and component licensing, use the [GCC driver README](https://github.com/DnCraptor/murm386/blob/main/apps/gcc/README.md). The compiled SDK staging directory does not duplicate license texts; separately distributed binary packages must comply with each component's applicable license.
+
+## ELF2EZ command
+
+The converter accepts `elf2ez [/y] [--thumb2] [--xip] [-o output] <input-file>`. For example, `ELF2EZ -o DEMO.EXE DEMO.ELF` selects an explicit output filename. `/y` permits overwriting; `--xip` requires compatible input built with the appropriate XIP runtime. Conversion does not resolve missing firmware imports or turn an arbitrary hosted ARM executable into an FDOS application. See [Native applications](Native-Applications) and [converter source](https://github.com/DnCraptor/murm386/blob/main/apps/elf2ez/elf2ez.c).

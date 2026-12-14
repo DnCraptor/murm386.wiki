@@ -31,3 +31,7 @@ These are build settings, not performance or compatibility guarantees. Consult t
 - [PM32 architecture](https://github.com/DnCraptor/murm386/blob/main/docs/FDOS-PM32-architecture.md)
 
 The architecture documents include historical experiments and proposed work. Their status sections distinguish implemented features from open tasks.
+
+## Runtime memory control
+
+See [JIT cache and memory control](JIT-Cache) for the JITMEM utility, cache lifecycle and the status of persistent SD caching. The [Memory architecture](Memory-Architecture) page explains SRAM regions and guest/native memory ownership.

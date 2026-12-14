@@ -22,3 +22,5 @@ The DOS API table exposes the native FRANK adapter at slot 124 (`dos_api_frank`)
 - Do not infer support for all upstream services or GCC helpers from successful compilation of one application.
 
 References: [FRANK compatibility sources](https://github.com/DnCraptor/murm386/tree/main/src/compat/frank), [exports.c](https://github.com/DnCraptor/murm386/blob/main/src/compat/frank/exports.c), [DOS API table](https://github.com/DnCraptor/murm386/blob/main/src/dos_api.c), [FRANK Dev upstream](https://github.com/rh1tech/frank-dev).
+
+The native compatibility blocks were added in DOS API v26. Native clients requesting v26 and the minimum compatibility stack can use both `dos_frank()` and `dos_picomite()`; see [Native DOS API](Native-DOS-API) for lifetime and memory constraints.

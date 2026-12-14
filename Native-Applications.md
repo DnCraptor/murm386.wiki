@@ -31,3 +31,8 @@ Copy an application built for the appropriate ABI to an accessible DOS directory
 For loader failures, retain the exact `ARM ELF:` or `ARM EZ:` diagnostic. An undefined symbol is an import-resolution issue; an unsupported ELF type or relocation is a format/toolchain issue; insufficient memory is a separate class of failure. Do not simply rename an incompatible executable to `.ELF` or `.EZ`.
 
 Implementation: [task.c](https://github.com/DnCraptor/murm386/blob/main/src/fdos/task.c), [DOS API table](https://github.com/DnCraptor/murm386/blob/main/src/dos_api.c), [EZ Flash support](https://github.com/DnCraptor/murm386/blob/main/src/fdos/ez_flash.c).
+
+## Further reading
+
+- [Native DOS API](Native-DOS-API) — versioned services, callbacks and compatibility blocks.
+- [Application catalog](Application-Catalog) — staged executables and companion files.

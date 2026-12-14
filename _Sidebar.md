@@ -19,6 +19,8 @@
 **Compatibility and diagnostics**
 
 - [DOS compatibility](DOS-Compatibility)
+- [FCOM command reference](FCOM-Reference)
+- [Application catalog](Application-Catalog)
 - [Game and application compatibility](Game-Compatibility)
 - [Benchmarks](Benchmarks)
 - [Troubleshooting](Troubleshooting)
@@ -26,9 +28,13 @@
 **Development and internals**
 
 - [Native applications (ELF/EZ)](Native-Applications)
+- [Native DOS API](Native-DOS-API)
 - [FRANK ABI](FRANK-ABI)
 - [Development tools](Development-Tools)
 - [CPU, JIT and memory](CPU-and-JIT)
+- [JIT cache and memory control](JIT-Cache)
+- [Memory architecture](Memory-Architecture)
+- [PC device architecture](PC-Device-Architecture)
 - [Building from source](Building-from-Source)
 - [Coprocessor](Coprocessor)
 
