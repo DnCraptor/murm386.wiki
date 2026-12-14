@@ -1,0 +1,18 @@
+# Murm386
+
+Murm386 is PC/AT-compatible firmware for RP2350 microcontrollers. It combines the XRIP x86 interpreter, native FreeDOS integration, emulated PC peripherals and, in suitable builds, dynamic x86-to-ARM translation.
+
+The current source uses the XRIP 386 core. Older documentation describing selectable 286 and original 386 cores refers to earlier revisions.
+
+## Documentation
+
+- [Supported hardware](Supported-Hardware)
+- [Getting started](Getting-Started)
+- [Keyboard shortcuts and setup](Keyboard-Shortcuts)
+- [CPU, JIT and memory](CPU-and-JIT)
+- [Building from source](Building-from-Source)
+- [Coprocessor](Coprocessor)
+
+This documentation starts from the main branch at firmware version 1.38. Build options are not a guarantee that every hardware combination or DOS application has been qualified.
+
+[Version file](https://github.com/DnCraptor/murm386/blob/main/version.txt) · [Build configuration](https://github.com/DnCraptor/murm386/blob/main/CMakeLists.txt)
