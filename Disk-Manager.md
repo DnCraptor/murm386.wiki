@@ -45,7 +45,7 @@ The SD-CARD option exposes the raw card through the BIOS disk interface, with it
 
 USB DEVICE mode exports the first attached image, checked in this order: FDD-0, FDD-1, ATA0-0, ATA0-1, ATA1-0, ATA1-1. With no attached image, DEVICE falls back to raw SD and enables SD-CARD if necessary. It opens the Disk Manager at startup. See [USB and storage](USB-and-Storage) for the role-switching procedure.
 
-The modem firmware row accepts `.bin` files. It is a separate flashing operation, not a guest drive; select Flash and Exit only with the correct modem firmware.
+The modem firmware row accepts `.bin` files. It is a separate flashing operation, not a guest drive; the programmer expects a merged classic ESP32 image and USB HOST mode. See [Wi-Fi modem](WiFi-Modem) for the programming procedure and limitations.
 
 Implementation: [diskui.c](https://github.com/DnCraptor/murm386/blob/main/src/diskui.c), [diskui.h](https://github.com/DnCraptor/murm386/blob/main/src/diskui.h).
 

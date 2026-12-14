@@ -19,7 +19,7 @@ Win+F12 switches to the [Disk Manager](Disk-Manager).
 | PS/2 or USB Mouse, NES Mouse, NumPad Mouse | Choose mouse input sources |
 | Mouse speed, Invert Mouse Y | Adjust mouse sensitivity and Y direction |
 | NES Joystick, USB Joystick, Mouse as Joystick, Joystick buttons | Configure game-port input; see [Input devices](Input-Devices) |
-| USB modem | Enable the modem on COM1 or disable it |
+| USB modem | Enable the USB HOST serial modem on COM1 or disable it; see [Wi-Fi modem](WiFi-Modem) |
 | CPU | Guest execution speed limit, expressed as an approximate MIPS class |
 | RP2350 Freq, CPU Voltage | Physical microcontroller clock and core voltage |
 | PSRAM Freq, Flash Freq | External memory clock settings |

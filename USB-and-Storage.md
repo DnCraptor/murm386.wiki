@@ -4,7 +4,7 @@ The native USB controller has two runtime roles. It cannot act as USB HOST and U
 
 ## HOST
 
-HOST is used for supported USB peripherals, including HID keyboard/mouse and USB mass-storage host support. Device compatibility depends on the hardware and firmware build.
+HOST is used for supported USB peripherals, including HID keyboard/mouse, USB mass-storage host support and USB serial modems mapped to guest COM1. Device compatibility depends on the hardware and firmware build. See [Wi-Fi modem and DOS networking](WiFi-Modem) for connection, ESP32 flashing and PPP.
 
 ## DEVICE (export a disk image to a computer)
 

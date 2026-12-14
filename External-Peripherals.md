@@ -12,6 +12,10 @@ The PS/2 keyboard and mouse use the board's clock/data lines, with availability 
 
 Use a FAT-formatted SD card for firmware data. Use the Disk Manager to attach images. USB DEVICE exposes the first attached image, or the raw SD fallback when enabled. Treat it like removable storage: flush and safely eject on the computer before returning to HOST. Do not edit a mounted filesystem concurrently. See [USB and storage](USB-and-Storage).
 
+## USB Wi-Fi modem
+
+An external USB serial modem can provide DOS COM1 access to Wi-Fi. No direct RP2350 UART wiring is required for the tested USB-connected ESP32/CH340C arrangement. See [Wi-Fi modem and DOS networking](WiFi-Modem) for the supported connection, ZiModem firmware and DOSPPP/mTCP setup.
+
 ## Experimental M1P2 HOST to M2P2 SLAVE connection
 
 This table is the fixed-direction EXT test wiring specified in [EXT2_TEST.md](https://github.com/DnCraptor/murm386/blob/main/coprocessor/EXT2_TEST.md). It is not the C2 bus or a finished C0 production PCB design.

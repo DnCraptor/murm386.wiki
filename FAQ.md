@@ -32,6 +32,10 @@ These answers address questions raised in the [Murm386 community topic](https://
 
 **Why does my joystick not work in a game?** Enable the relevant NES/USB/Mouse as Joystick option in Win+F11 and calibrate inside the guest game. Recognizing a USB device, exposing gameport axes/buttons and passing a game's calibration are separate tests. A mouse used as a joystick may not behave like a centered analog stick.
 
+## Wi-Fi modem and networking
+
+**How can I access the Internet or set DOS time through Wi-Fi?** Connect a supported USB serial modem in HOST mode, enable COM1 in Win+F11, and use the tested modified ZiModem with DOSPPP and mTCP. DHCP in DOS did not work in that reported configuration; SNTP did. See [Wi-Fi modem and DOS networking](WiFi-Modem) for the complete available procedure and original package links.
+
 ## Video and sound
 
 **HDMI TV works but a DVI monitor does not. What now?** Test with HDMI audio disabled and, where available, a DVI-oriented/PIO firmware. Older PIO builds worked on monitors that rejected particular HSTX test builds; this is not a universal monitor compatibility result. If the menu becomes invisible, use Delete during startup to enter Safe Setup. With USB, repeat Delete during the startup input window if a held key was missed. See [Troubleshooting](Troubleshooting).

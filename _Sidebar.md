@@ -14,6 +14,7 @@
 - [Hardware settings / Safe Setup](BIOS-Setup)
 - [Disk Manager](Disk-Manager)
 - [USB and storage](USB-and-Storage)
+- [Wi-Fi modem and DOS networking](WiFi-Modem)
 - [Video modes](Video-Modes)
 - [Video mode matrix](Video-Mode-Matrix)
 - [Audio](Audio)

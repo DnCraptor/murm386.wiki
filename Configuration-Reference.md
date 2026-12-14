@@ -79,7 +79,7 @@ Voltage values displayed by the UI: `15` = 1.30 V, `16` = 1.35 V, `17` = 1.40 V,
 | `mouse_sensitivity` | Index 0–8; 4 = 1× | 4 |
 | `usb` | HOST or DEVICE | HOST |
 | `usb_modem` | NONE or COM1 | NONE |
-| `esp_firmware` | ESP32 modem firmware filename or none | none |
+| `esp_firmware` | ESP32 modem firmware filename or none; see [Wi-Fi modem](WiFi-Modem) | none |
 
 Sensitivity indices 0–8 correspond to 1/4×, 1/3×, 1/2×, 2/3×, 1×, 1.5×, 2×, 3× and 4×. Availability depends on the board and build.
 
