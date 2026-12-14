@@ -1,5 +1,7 @@
 # Getting started
 
+[На русском языке](Getting-Started-ru)
+
 1. Select a UF2 matching your board and memory configuration from the [releases](https://github.com/DnCraptor/murm386/releases).
 2. Put the RP2350 into BOOTSEL mode and copy the UF2 to the USB mass-storage boot drive.
 3. Prepare the SD card and connect the display and keyboard supported by your board.

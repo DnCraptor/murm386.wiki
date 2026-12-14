@@ -1,5 +1,7 @@
 # DOS compatibility
 
+[На русском языке](DOS-Compatibility-ru)
+
 Murm386 supports two distinct boot paths. Report which one you use when describing a compatibility problem.
 
 | Boot path | Description |

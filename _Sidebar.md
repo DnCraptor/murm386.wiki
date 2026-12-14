@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Overview](Overview)
+- [Документация на русском](Overview-ru)
 - [Supported hardware](Supported-Hardware)
 - [Board pinouts](Board-Pinouts)
 - [External peripherals](External-Peripherals)

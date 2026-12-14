@@ -1,5 +1,7 @@
 # Frequently asked questions
 
+[На русском языке](FAQ-ru)
+
 These answers address questions raised in the [Murm386 community topic](https://t.me/ZX_MURMULATOR/285125) between August and December 2026, reviewed against the v1.38 source. Older experimental UF2 names and configuration instructions are not necessarily applicable to current releases.
 
 ## Which firmware should I install?

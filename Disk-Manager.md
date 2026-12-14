@@ -1,5 +1,7 @@
 # Disk Manager
 
+[На русском языке](Disk-Manager-ru)
+
 Open the Disk Manager with **Win+F12**. Use Up/Down to move between rows. Enter selects an image or ejects the currently attached image; Left/Right changes the toggle rows. The file browser uses Up/Down, Enter to open a directory or select a file, and Esc to return to the drive list.
 
 ## Drive and device rows

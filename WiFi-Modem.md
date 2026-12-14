@@ -1,5 +1,7 @@
 # USB Wi-Fi modem and DOS networking
 
+[На русском языке](WiFi-Modem-ru)
+
 Murm386 can expose an external Wi-Fi serial modem to DOS as COM1. The RP2350 does not emulate an Ethernet adapter for this purpose: DOS communicates with the modem through the emulated UART and the RP2350's USB HOST serial driver.
 
 ```text

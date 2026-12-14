@@ -1,5 +1,7 @@
 # Running native Doom
 
+[На русском языке](Native-Doom-ru)
+
 The repository stages an ARM/EZ Doom executable in [apps/compiled](https://github.com/DnCraptor/murm386/tree/main/apps/compiled). Despite its `.EXE` extension, it is not the original DOS x86 executable. It needs the native DOS loader and working QSPI PSRAM. Game data must be supplied separately from a lawful copy.
 
 ## Installation

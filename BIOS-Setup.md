@@ -1,5 +1,7 @@
 # Hardware settings and Safe Setup
 
+[На русском языке](BIOS-Setup-ru)
+
 ## Opening the settings
 
 Press **Win+F11** during normal operation. Use Up/Down to select a row and Left/Right to change its value. Enter applies changes or opens the CPU speed submenu. Follow the confirmation prompt: some changes need a reboot, others can be saved without one. Esc may also open a save confirmation; it is not a universal undo operation.

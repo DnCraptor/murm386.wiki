@@ -1,5 +1,7 @@
 # Troubleshooting
 
+[На русском языке](Troubleshooting-ru)
+
 Start with the exact UF2 filename and board. The steps below distinguish firmware configuration, hardware and guest-program failures rather than assuming that all hangs are emulator bugs.
 
 ## No picture or no boot
