@@ -14,7 +14,8 @@ The repository's [apps/compiled](https://github.com/DnCraptor/murm386/tree/main/
 | `JITMEM.COM` | Runtime JIT arena control (guest utility) | [JITMEM](https://github.com/DnCraptor/murm386/tree/main/tools/jitmem) |
 | `fdc.com`, `fdlua.com`, `fdmedia.com` | Frank DEV Commander, Lua and media helper | [FDC](https://github.com/DnCraptor/murm386/tree/main/apps/fc) |
 | `doom.exe` | Native Doom port; game data required separately | [Doom](https://github.com/DnCraptor/murm386/tree/main/apps/doom) |
-| `GEOSCAPE.EXE` | Native Geoscape project; not a complete standalone X-COM game distribution | [Geoscape](https://github.com/DnCraptor/murm386/tree/main/apps/geoscape) |
+| `GEOSCAPE.EXE` | Native X-COM: UFO Defense geoscape; replaces the game's `UFOEXE\GEOSCAPE.EXE`, game data required | [Geoscape](https://github.com/DnCraptor/murm386/tree/main/apps/geoscape), [Native X-COM](Native-XCOM) |
+| `TACTICAL.EXE` | Native X-COM: UFO Defense ground battle; replaces the game's `UFO2EXE\TACTICAL.EXE`, game data required | [Tactical](https://github.com/DnCraptor/murm386/tree/main/apps/tactical), [Native X-COM](Native-XCOM) |
 | `tiny.exe`, `TINY.BIN` | TINY 2.1 native program and model data | [TINY](https://github.com/DnCraptor/murm386/tree/main/apps/tiny) |
 | `TEST.EXE` | Native test application | [Test project](https://github.com/DnCraptor/murm386/tree/main/apps/test) |
 
@@ -58,4 +59,4 @@ For configuration, individual components, compatibility limitations and build in
 
 See also the [WINN guide](WINN-Guide) and [Frank DEV Commander guide](Frank-DEV-Commander).
 
-See [Running native Doom](Native-Doom) for the required IWAD files, working directory and startup troubleshooting.
+See [Running native Doom](Native-Doom) for the required IWAD files, working directory and startup troubleshooting, and [Native X-COM](Native-XCOM) for installing and starting the native geoscape and battle.

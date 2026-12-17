@@ -22,11 +22,11 @@ The Incredible Machine 2 (TIM2) was the reason for the experimental 2 MiB EMS-ca
 
 Lode Runner (`LODE.COM`) hung shortly after startup on v1.31-np-jit32-3. A fix was announced on 5 December in the HSTX `-4` build, with XT (0.330 MIPS) recommended to avoid excessive game speed. A later `-6` Z2 build also addressed the missing status line. Retest the current firmware, including the status line, rather than marking the title fully passed from the fix announcement alone.
 
-The adapted X-COM alpha announced on 11 December is not the original DOS executable. Test original guest and adapted versions separately. See [Community test reports](Community-Test-Reports) for dated references and [Running native Doom](Native-Doom) for the ARM Doom port.
+X-COM: UFO Defense (Russian DOS release) has native ARM replacements for both of its main programs, the geoscape and the ground battle; the package `Xcom_Ufo_Defense_RUS_patched_murm386_02.zip` of 17 December, with the battle completed, is in UAT. It is not the original DOS executable: test the original guest game and the native version separately. See [Native X-COM](Native-XCOM), [Community test reports](Community-Test-Reports) for dated references and [Running native Doom](Native-Doom) for the ARM Doom port.
 
 ## Retest queue
 
-The following are useful coverage targets, not published pass/fail claims: X-COM: UFO Defense, Duke Nukem 3D, FastDoom, Wolf8086, Dungeon Keeper, King's Bounty and DOS Navigator. Test the exact original executable separately from native ARM ports, patches and enhanced editions.
+The following are useful coverage targets, not published pass/fail claims: X-COM: UFO Defense (original and native), Duke Nukem 3D, FastDoom, Wolf8086, Dungeon Keeper, King's Bounty and DOS Navigator. Test the exact original executable separately from native ARM ports, patches and enhanced editions.
 
 ## How to report a result
 

@@ -41,6 +41,17 @@ Floppy changes can take effect without rebooting. Changes to HDDs, ATA device ty
 
 This is independent of the BIOS row. Save and reboot after changing the boot OS.
 
+## What boots from where
+
+| BOOT OS | What boots | From where |
+| --- | --- | --- |
+| Native | The firmware's integrated DOS | From the SD card: only with BIOS `[native]` and BOOT OS `Native`. Set SD-CARD to First or Last so DOS sees its partitions. |
+| Guest | A guest OS (MS-DOS, Windows etc.) | Only from a floppy image (FDD-0/FDD-1) or a hard disk image (ATA). |
+
+A guest OS cannot boot from the SD card itself. For example, MS-DOS 7.22 installed directly on the SD will not boot as Guest: install it into a floppy or hard disk image, attach the image in Win+F12, select BOOT OS `Guest`, save and reboot. Only the integrated DOS (Native) boots from the SD.
+
+Native applications (such as [native Doom](Native-Doom) and [X-COM](Native-XCOM)) run only under the integrated DOS (Native).
+
 ## Raw SD and USB DEVICE mode
 
 The SD-CARD option exposes the raw card through the BIOS disk interface, with its position set to First or Last. This is distinct from mounting an ordinary image file. Back up the card before allowing guest software to modify raw storage.

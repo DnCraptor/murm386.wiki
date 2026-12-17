@@ -33,6 +33,7 @@
 - [Game and application compatibility](Game-Compatibility)
 - [Community test reports](Community-Test-Reports)
 - [Running native Doom](Native-Doom)
+- [Native X-COM: UFO Defense](Native-XCOM)
 - [Benchmarks](Benchmarks)
 - [Performance tuning](Performance-Tuning)
 - [Troubleshooting](Troubleshooting)

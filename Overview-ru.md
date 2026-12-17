@@ -15,6 +15,7 @@ Murm386 — прошивка для микроконтроллеров RP2350, �
 - [Совместимость DOS, игры, EMS и LTEMM](DOS-Compatibility-ru)
 - [Wi-Fi-модем и доступ к сети](WiFi-Modem-ru)
 - [Запуск нативного Doom](Native-Doom-ru)
+- [Нативный X-COM: UFO Defense](Native-XCOM-ru)
 - [Устранение неполадок и отчёты о тестировании](Troubleshooting-ru)
 
 ## Остальные разделы Wiki (на английском)

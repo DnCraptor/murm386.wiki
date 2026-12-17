@@ -18,6 +18,7 @@ Selected dated observations from the public project topic, August–December 202
 | 11 Dec | HSTX digital output, v1.32 | DVI success reported with audio selectable in setup; concern about losing picture after enabling audio led to Safe Setup feature. | [Success](https://t.me/ZX_MURMULATOR/285125/309646), [request](https://t.me/ZX_MURMULATOR/285125/309652) |
 | 11 Dec | Safe Setup, v1.33 | PS/2 Delete confirmed by user; USB initialization timeout increased in subsequent build. | [PS/2](https://t.me/ZX_MURMULATOR/285125/309665), [USB change](https://t.me/ZX_MURMULATOR/285125/309676) |
 | 11 Dec | X-COM: UFO adapted version | Early alpha announced, intro audio question and further GEOSCAPE update; not a completed compatibility test of the original x86 title. | [Alpha](https://t.me/ZX_MURMULATOR/285125/309664), [intro audio](https://t.me/ZX_MURMULATOR/285125/309685), [update](https://t.me/ZX_MURMULATOR/285125/309905) |
+| 17 Dec | X-COM: UFO native version, archive `_02` | Native ground battle (TACTICAL) completed alongside the native geoscape; package handed to UAT. No test results yet. | [Native X-COM](Native-XCOM) |
 
 ## What to retest
 

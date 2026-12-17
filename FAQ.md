@@ -18,6 +18,8 @@ These answers address questions raised in the [Murm386 community topic](https://
 
 ## Disks and boot
 
+**How do I boot from an SD card with DOS (e.g. 7.22) installed on it?** You cannot: only the integrated DOS (BIOS `[native]`, BOOT OS `Native`) boots from the SD. A guest OS boots only from a floppy or hard disk image with BOOT OS `Guest`. See [what boots from where](Disk-Manager#what-boots-from-where).
+
 **Do I need to install DOS from a floppy?** Not for Native boot. Select the integrated BIOS and Native boot OS in Win+F12, and configure accessible DOS storage. A floppy or hard disk may still supply startup files and applications. Native boot does not execute the DOS kernel from that floppy. See [DOS compatibility](DOS-Compatibility).
 
 **Why is the SD card not visible as H:?** SD-CARD must be First or Last in Win+F12. These are BIOS disk positions, not fixed DOS letters. In the simple case of one recognized primary partition on each of three HDD images, First places the card before those images (normally C:); Last places it after them (normally F:). Partition layout, boot order and DOS configuration determine actual letters. The four ATA slots are distinct from the additional raw BIOS disk. A November user report found that all four images plus SD were not usable together in that configuration; use three images as a practical workaround if a drive is missing. See [Disk Manager](Disk-Manager).
@@ -51,6 +53,8 @@ These answers address questions raised in the [Murm386 community topic](https://
 ## Applications
 
 **Why is native Doom faster than DOS Doom?** The native port runs ARM code directly; the original x86 executable still runs through the guest CPU. They are not interchangeable benchmark workloads. See [Running native Doom](Native-Doom).
+
+**How do I start native X-COM?** Under the integrated DOS (BIOS `[native]`, BOOT OS `Native`) change to the game directory and run `UFO.BAT`; the native `GEOSCAPE.EXE` and `TACTICAL.EXE` replace the originals, which are renamed to `.ORG`. See [Native X-COM](Native-XCOM).
 
 **Is WINN Microsoft Windows or a leaked Windows build?** No. It is a native reimplementation of Windows APIs with guest executable support. The project discussion explicitly describes use of public SDK/DDK information and existing reimplementation projects, not leaked Windows sources. `SYSTEM.INI` beside WINN is not the firmware `config.ini`. See [WINN guide](WINN-Guide).
 
